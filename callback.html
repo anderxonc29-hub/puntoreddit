@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Autorización completada</title></head>
+<body>
+  <h1>Autorización recibida</h1>
+  <p>Copia la URL completa de la barra de direcciones y pégala en Termux.</p>
+  <p id="info"></p>
+  <script>
+    const p = new URLSearchParams(location.search);
+    const el = document.getElementById("info");
+    el.textContent = p.get("code") ? "Código recibido correctamente." : "Sin código en la URL.";
+  </script>
+</body>
+</html>
